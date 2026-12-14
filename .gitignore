@@ -1,0 +1,44 @@
+# Python and editors
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.idea/
+.vscode/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+build/
+dist/
+*.egg-info/
+.DS_Store
+Thumbs.db
+
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+secrets.*
+credentials*.json
+
+# Datasets, training outputs and local storage
+data/
+datasets/
+runs/
+outputs/
+checkpoints/
+*.tif
+*.tiff
+*.pth
+*.pt
+*.ckpt
+*.safetensors
+*.onnx
+*.log
+*.sqlite*
+*.db
+*.zip
+*.rar
