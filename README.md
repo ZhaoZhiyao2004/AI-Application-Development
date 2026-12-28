@@ -2,7 +2,9 @@
 
 从遥感影像文件的处理开始，逐步构建一个可以检查训练数据、查询异常记录和引用标注规范的助手。
 
-**当前进度** · [Day 01　字符串与训练日志](01-Python/Day01/README.md)　｜　[练习代码](01-Python/Day01/practice.py)　｜　[每日笔记模板](DAILY_TEMPLATE.md)
+**[知识点复习笔记](REVIEW.md)**　｜　[按学习日查找](REVIEW.md#目录)　｜　[易错点速查](REVIEW.md#易错点速查)
+
+**练习示例** · [Day 01　字符串与训练日志](01-Python/Day01/README.md)　｜　[练习代码](01-Python/Day01/practice.py)　｜　[每日笔记模板](DAILY_TEMPLATE.md)
 
 ## 学习路线
 
